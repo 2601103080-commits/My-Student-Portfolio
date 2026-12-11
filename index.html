@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My Student Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -11,7 +12,7 @@
 
 <nav class="navbar">
 <a class="logo" href="#home">
-<img src="assets\LOGO.jpg" alt="DC logo">
+<img src="assets/LOGO.jpg" alt="DC logo">
 </a>
 <div class="nav-links">
 <a href="#home">Home</a>
@@ -27,10 +28,15 @@
 <div class="hero-text">
 <h1>Denver Conde</h1>
 <p class="hero-role">IT Student | Former Broadcaster</p>
+<p class="hero-intro">I mix a broadcaster’s storytelling with a growing love for UI design.</p>
+<div class="hero-actions">
+<a class="btn btn-solid" href="#projects">View my projects</a>
+<a class="btn" href="#contacts">Contact me</a>
+</div>
 </div>
 
 <div class="hero-photo-frame">
-<img src="assets\PFP.png" alt="Portrait of Denver Conde" width="400" height="400">
+<img src="assets/PFP.png" alt="Portrait of Denver Conde" class="portfolio-photo" width="400" height="400">
 </div>
 </header>
 
@@ -47,8 +53,10 @@
 
 <p>I consider myself a curious and adaptable learner who enjoys discovering new things and improving through experience.</p>
 
-<h3>My Goal:</h3>
+<div class="goal">
+<h3>My Goal</h3>
 <p>My goal is to become a skilled professional in the technology industry, particularly in UI design. I want to combine creativity and technical knowledge to create digital experiences that are both visually appealing and easy to use. I also hope to continue exploring different areas of IT as I grow in this field.</p>
+</div>
 </div>
 </section>
 
@@ -71,7 +79,7 @@
 
 <div class="cert-grid cert-3">
 <figure class="cert">
-<img src="assets\T1.jpg" alt="Technical certificate 1">
+<img src="assets/T1.jpg" alt="Technical certificate 1">
 <figcaption>
 <strong>Core Generative AI Skills</strong>
 <span>2026</span>
@@ -79,7 +87,7 @@
 </figure>
 
 <figure class="cert">
-<img src="assets\T2.jpg" alt="Technical certificate 2">
+<img src="assets/T2.jpg" alt="Technical certificate 2">
 <figcaption>
 <strong>HTML Essentials</strong>
 <span>2026</span>
@@ -87,7 +95,7 @@
 </figure>
 
 <figure class="cert">
-<img src="assets\T3.jpg" alt="Technical certificate 3">
+<img src="assets/T3.jpg" alt="Technical certificate 3">
 <figcaption>
 <strong>CSS Essentials</strong>
 <span>2026</span>
@@ -109,7 +117,7 @@
 
 <div class="cert-grid cert-2">
 <figure class="cert">
-<img src="assets\C3.jpg" alt="Journalism certificate 1">
+<img src="assets/C3.jpg" alt="Journalism certificate 1">
 <figcaption>
 <strong>1st Place - Best DevCom</strong>
 <strong>National Schools Press Conference (NSPC)</strong>
@@ -118,7 +126,7 @@
 </figure>
 
 <figure class="cert">
-<img src="assets\C2.jpg" alt="Journalism certificate 2">
+<img src="assets/C2.jpg" alt="Journalism certificate 2">
 <figcaption>
 <strong>4th Place - Best TV Newscast</strong>
 <strong>National Schools Press Conference (NSPC)</strong>
@@ -179,13 +187,13 @@
 <div class="projects-grid">
 
 <article class="skill-card project-card">
-<img src="assets\P1.jpg" alt="Project 1 preview">
+<img src="assets/P1.jpg" alt="Project 1 preview">
 <h3>An ESP32 Based Sensor with Beamforming and SMS Notification</h3>
 <p>A low-cost emergency detection system that uses ESP32-based audio sensing and beamforming to detect whistle signals and send SMS alerts for faster emergency response.</p>
 </article>
 
 <article class="skill-card project-card">
-<img src="assets\P2.png" alt="Project 2 preview">
+<img src="assets/P2.png" alt="Project 2 preview">
 <h3>The Study Brew Cafe Website</h3>
 <p>A responsive cafe website that showcases Study Brew Cafe’s menu, services, and information while providing visitors with an easy and convenient browsing experience.</p>
 </article>
@@ -202,19 +210,19 @@
 
 <div class="contact-stack">
 
-<div class="contact-pill contact-gmail">
+<a href="mailto:2601103080@student.buksu.edu.ph" class="contact-pill contact-gmail">
 <span class="contact-icon" aria-hidden="true">
 <svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor">
 <path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"></path>
 </svg>
 </span>
 <span class="contact-text">
-<strong>GMAIL</strong>
+<strong>Email</strong>
 <span>2601103080@student.buksu.edu.ph</span>
 </span>
-</div>
+</a>
 
-<div class="contact-pill contact-phone">
+<a href="tel:+639121400906" class="contact-pill contact-phone">
 <span class="contact-icon" aria-hidden="true">
 <svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor">
 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
@@ -224,7 +232,7 @@
 <strong>+63 912 140 0906</strong>
 <span>Mobile number</span>
 </span>
-</div>
+</a>
 
 <div class="contact-pill contact-facebook">
 <span class="contact-icon" aria-hidden="true">
